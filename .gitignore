@@ -1,0 +1,11 @@
+.env
+.venv/
+inbox.jsonl
+.read_offset
+downloads/
+__pycache__/
+.idea/
+.DS_Store
+*.log
+*.pyc
+.claude/skills/user-projects/
